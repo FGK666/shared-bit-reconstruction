@@ -30,7 +30,7 @@ The formalization covers these specific lemmas; it does not formalize the full c
 
 ## Verify the Lean 4 Code
 
-Requires [Lean 4](https://leanprover.github.io/) (toolchain pinned in `lean/lean-toolchain`; tested with `leanprover/lean4:v4.14.0`):
+Requires [Lean 4](https://leanprover.github.io/) (toolchain pinned in `lean/lean-toolchain`; written for `leanprover/lean4:v4.14.0`):
 
 ```bash
 lean lean/SharedBitReconstruction.lean
