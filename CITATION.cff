@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp nonadaptive query bounds for shared-bit reconstruction from three-way partitions"
+abstract: >-
+  Each of at most m independent bits is shared by an unknown subset of n labelled sites.
+  A query partitions the sites into three classes; each bit contributes 0, 2 or 8/3 according
+  to the number of classes it meets, and only the sum is observed. For fixed m >= 2, the minimum
+  number of nonadaptive queries for exact reconstruction is determined up to an additive
+  O_m(n^(k-1)) term with k = 1 + floor(log2 m). Adaptive queries need Theta_m(n) in the worst case.
+authors:
+  - name: "FGK"
+version: "v1.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+keywords:
+  - hypergraph reconstruction
+  - three-way queries
+  - tensor prices
+  - nonadaptive learning
+type: article
