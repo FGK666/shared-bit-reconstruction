@@ -36,7 +36,6 @@ Requires [Lean 4](https://leanprover.github.io/) (toolchain pinned in `lean/lean
 lean lean/SharedBitReconstruction.lean
 ```
 
-The same command runs in CI (`.github/workflows/lean.yml`) on every push.
 
 ## Repository Layout
 
@@ -45,7 +44,6 @@ The same command runs in CI (`.github/workflows/lean.yml`) on every push.
 ├── README.md
 ├── LICENSE                            # CC BY 4.0
 ├── CITATION.cff
-├── .github/workflows/lean.yml         # CI: compiles the Lean file on every push
 ├── paper/
 │   ├── FGK-en.pdf                     # English full paper
 │   └── FGK-zh.pdf                     # 中文完整版论文
