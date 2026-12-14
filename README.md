@@ -27,6 +27,7 @@ a_m = \begin{cases} 1/2, & 2^{k-1} \le m \le 2^k - 2, \\ 2/3, & m = 2^k - 1. \en
 4. The two-bit linear remainder constraint $2b + a \le 4$ for $n > 6$ (Section 6).
 
 The formalization covers these specific lemmas; it does not formalize the full combinatorial arguments.
+new uploaded paper demonstrate a stronger result
 
 ## Verify the Lean 4 Code
 
